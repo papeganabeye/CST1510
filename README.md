@@ -1,6 +1,6 @@
 # CST1510
 
-**Pape Beye** · Lane: AI / Data Science
+**Pape Gana Beye** · Lane: AI / Data Science
 
 ## CW1 — Weeks 1 to 7
 

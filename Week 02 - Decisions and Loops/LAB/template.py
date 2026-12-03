@@ -2,7 +2,7 @@
 RECORD CHECK  -  my version
 ===========================
 
-Name  : Pape Beye
+Name  : Pape Gana Beye
 Lane  : AI / Data Science
 Date  : 2026-12-03
 
