@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "python3",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true,
+    "**/__pycache__": true
+  },
+  "editor.formatOnSave": false,
+  "python.analysis.typeCheckingMode": "off",
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}

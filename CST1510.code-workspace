@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "CST1510",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${fileDirname}",
+    "files.exclude": {
+      "**/.ipynb_checkpoints": true,
+      "**/__pycache__": true,
+      "**/.venv": true
+    },
+    "editor.formatOnSave": false,
+    "python.analysis.typeCheckingMode": "off"
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-toolsai.jupyter"
+    ]
+  }
+}

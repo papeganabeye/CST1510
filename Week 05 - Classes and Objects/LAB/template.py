@@ -2,11 +2,11 @@
 RECORD CHECK  -  my version
 ===========================
 
-Name  : Pape Beye
+Name  : Pape Gana Beye
 Lane  : AI / Data Science
 Date  : 2026-12-03
 
-Run it:   python template.py
+Run it in VS Code:  python template.py
 """
 
 
@@ -25,12 +25,28 @@ class Record:
         """Return OVER LIMIT, WARNING or OK from loaded versus expected."""
         percent = (self.value / self.limit) * 100
         if percent >= 100:
-            result = "OVER LIMIT"
-        elif percent >= 90:
-            result = "WARNING"
-        else:
-            result = "OK"
-        return result
+            return "OVER LIMIT"
+        if percent >= 90:
+            return "WARNING"
+        return "OK"
+
+    def print_report(self):
+        """Print one bordered report for this dataset."""
+        status = self.status()
+        difference = self.limit - self.value
+        percent = (self.value / self.limit) * 100
+        print()
+        print("=" * 34)
+        print(f"  RECORD CHECK  -  {self.label}")
+        print("=" * 34)
+        print(f"  Rows loaded : {self.value:>10.2f}")
+        print(f"  Expected    : {self.limit:>10.2f}")
+        print(f"  Missing     : {difference:>+10.2f}")
+        print(f"  Of expected : {percent:>9.1f} %")
+        print(f"  Status      : {status:>10}")
+        print("=" * 34)
+        if status == "OVER LIMIT":
+            Record.over_limit_count += 1
 
 
 def load_records(path):
@@ -47,24 +63,12 @@ def load_records(path):
 
 
 records = load_records("my_records.txt")
-over_limit_count = 0
+Record.over_limit_count = 0
 
 for record in records:
-    status = record.status()
-    print()
-    print("=" * 34)
-    print(f"  RECORD CHECK  -  {record.label}")
-    print("=" * 34)
-    print(f"  Rows loaded : {record.value:>10.2f}")
-    print(f"  Expected    : {record.limit:>10.2f}")
-    difference = record.limit - record.value
-    percent = (record.value / record.limit) * 100
-    print(f"  Difference  : {difference:>+10.2f}")
-    print(f"  Of expected : {percent:>9.1f} %")
-    print(f"  Status      : {status:>10}")
-    print("=" * 34)
-    if status == "OVER LIMIT":
-        over_limit_count += 1
-        Record.over_limit_count += 1
+    record.print_report()
 
-print(f"Checked {len(records)} records. {over_limit_count} were OVER LIMIT.")
+print(
+    f"Checked {len(records)} records. "
+    f"{Record.over_limit_count} were OVER LIMIT."
+)
