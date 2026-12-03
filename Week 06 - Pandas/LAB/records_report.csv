@@ -1,0 +1,7 @@
+label,value,limit,percent,status
+survey_2026,1187,1200,98.91666666666666,WARNING
+census_clean,1200,1000,120.0,OVER LIMIT
+sensor_batch,450,500,90.0,WARNING
+model_eval,930,1000,93.0,WARNING
+train_split,1010,1000,101.0,OVER LIMIT
+holdout_set,600,1000,60.0,OK

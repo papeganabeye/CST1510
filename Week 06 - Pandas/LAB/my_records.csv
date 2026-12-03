@@ -1,0 +1,7 @@
+label,value,limit
+survey_2026,1187,1200
+census_clean,1200,1000
+sensor_batch,450,500
+model_eval,930,1000
+train_split,1010,1000
+holdout_set,600,1000
