@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup venv + packages",
+      "type": "shell",
+      "command": "python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt",
+      "windows": {
+        "command": "python -m venv .venv && .venv\\Scripts\\python -m pip install -r requirements.txt"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Run hello.py",
+      "type": "shell",
+      "command": "python3 hello.py",
+      "windows": {
+        "command": "python hello.py"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

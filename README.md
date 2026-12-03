@@ -2,29 +2,47 @@
 
 **Pape Gana Beye** · Lane: AI / Data Science
 
-Coursework 1 (Weeks 1–7) — worked in **VS Code** with the Python and Jupyter extensions.
+## Open in VS Code
 
-## How to open (VS Code)
+**Option A — from GitHub (fastest)**  
+1. Install the [GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) extension if needed  
+2. In VS Code: `Ctrl+Shift+P` → **Git: Clone** → paste  
+   `https://github.com/papeganabeye/CST1510.git`  
+3. When asked, choose **Open** / **Open Workspace**  
+4. If VS Code offers `CST1510.code-workspace`, open that file
 
-1. `File → Open Folder → CST1510`
-2. Install recommended extensions when VS Code asks (Python + Jupyter)
-3. Create the venv for Week 6+:
+**Option B — already cloned**  
+Double-click `CST1510.code-workspace`  
+or in VS Code: `File → Open Workspace from File… → CST1510.code-workspace`
+
+**Option C — browser**  
+[Open this repo in vscode.dev](https://vscode.dev/github/papeganabeye/CST1510)
+
+When VS Code asks, install the recommended extensions (**Python** + **Jupyter**).
+
+### First-time setup (Week 6 needs packages)
+
+`Terminal → Run Task… → Setup venv + packages`  
+or:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-4. Select the `.venv` interpreter / notebook kernel
-5. Run each mini-project from that week's `LAB` folder:
+Then: `Python: Select Interpreter` → pick `.venv`.
+
+### Run a mini-project
+
+Open any week's `LAB/template.py`, then press `F5` (or Run Python File).
 
 ```bash
 cd "Week 01 - Values, Types and Input-Output/LAB"
-python template.py
+python3 template.py
 ```
 
-## CW1 — Weeks 1 to 7 (Excellent tier)
+## CW1 — Weeks 1 to 7
 
 | Week | Lab notebook | Mini-project |
 |------|--------------|--------------|
@@ -36,4 +54,4 @@ python template.py
 | 6 | `LAB/W06_Lab.ipynb` | `LAB/template.py` |
 | 7 | `LAB/W07_Lab.ipynb` | `LAB/template.py` |
 
-Only each week's `LAB` folder is submitted (see `.gitignore`), as in the module setup guide.
+Only each week's `LAB` folder is submitted (see `.gitignore`).
