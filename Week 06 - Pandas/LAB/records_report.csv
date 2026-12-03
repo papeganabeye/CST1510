@@ -1,4 +1,4 @@
-label,value,limit,percent,status
+dataset,rows_loaded,rows_expected,percent,status
 survey_2026,1187,1200,98.91666666666666,WARNING
 census_clean,1200,1000,120.0,OVER LIMIT
 sensor_batch,450,500,90.0,WARNING

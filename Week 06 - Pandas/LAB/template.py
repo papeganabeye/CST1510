@@ -6,7 +6,7 @@ Name  : Pape Gana Beye
 Lane  : AI / Data Science
 Date  : 2026-12-03
 
-Run it:   python template.py
+Run it in VS Code:  python template.py
 """
 
 import pandas as pd
@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 
 df = pd.read_csv("my_records.csv")
 
-df["percent"] = (df["value"] / df["limit"]) * 100
+df["percent"] = (df["rows_loaded"] / df["rows_expected"]) * 100
 df["status"] = df["percent"].apply(
     lambda p: "OVER LIMIT" if p >= 100 else ("WARNING" if p >= 90 else "OK")
 )

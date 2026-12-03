@@ -6,18 +6,18 @@ Name  : Pape Gana Beye
 Lane  : AI / Data Science
 Date  : 2026-12-03
 
-Run it:   python template.py
+Run it in VS Code:  python template.py
 """
 
 
 def parse_line(raw_line):
     """Parse a messy comma-separated AI dataset line into a dict."""
-    raw_line = raw_line.strip()
+    raw_line = raw_line.strip().lower()
     name_part, rest = raw_line.split(",", 1)
-    record = {"dataset": name_part.strip().lower()}
+    record = {"dataset": name_part.strip()}
     for piece in rest.split(","):
         key, value = piece.split("=", 1)
-        record[key.strip().lower()] = float(value.strip())
+        record[key.strip()] = float(value.strip())
     return record
 
 
